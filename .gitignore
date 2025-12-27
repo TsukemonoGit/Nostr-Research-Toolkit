@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Local data files
+events.json
+search_results.json
+ai_prompt.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db

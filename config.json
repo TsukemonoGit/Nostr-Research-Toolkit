@@ -1,0 +1,6 @@
+{
+  "relays": [
+    "wss://yabu.me",
+    "wss://relay-jp.nostr.wirednet.jp"
+  ]
+}
